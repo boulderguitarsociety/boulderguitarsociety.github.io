@@ -1,7 +1,7 @@
 ---
 layout: an-event
 title: "Mark Limber"
-brief: "We entertained at the <ins>Boulder Mountain Handmade</ins> fundraiser."
+brief: "Some of Mark's favorite pieces"
 tags:
 - Mark Limber
 - Sadie Zukowski
