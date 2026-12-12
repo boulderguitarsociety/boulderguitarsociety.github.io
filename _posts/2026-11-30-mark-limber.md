@@ -16,7 +16,9 @@ last_modified_at: 2026-12-12
 
 ![Mark Limber](/pics/20261130-MarkLimber2.jpg) 
 
-In addition to being your friendly newsletter assembler, Mark Limber is an avid and increasingly active guitarist. Mark started playing at age 7 and while he studied Math, not Music, at University (it was an accident!) he did manage to win a bunch of awards including landing the featured spot in a university-wide concierto competition, for which he performed Concierto del Sur by Manuel Ponce. He won't be playing that piece for you. 
+In addition to being your friendly newsletter assembler, 
+[Mark Limber](https://www.facebook.com/marklimbermusic/)
+is an avid and increasingly active guitarist. Mark started playing at age 7 and while he studied Math, not Music, at University (it was an accident!) he did manage to win a bunch of awards including landing the featured spot in a university-wide concierto competition, for which he performed Concierto del Sur by Manuel Ponce. He won't be playing that piece for you. 
 
 Mark's focus over the last 10 years has been playing pieces that he really enjoys, and hopefully you will too. 
 
