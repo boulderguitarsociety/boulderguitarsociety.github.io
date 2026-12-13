@@ -42,7 +42,7 @@ This program will feature several of Mark's favorite pieces and may very well in
 * MartinT
   - [Jesu,Joy of Man's Desiring](https://www.youtube.com/watch?v=NBrCa6GXzrU&t=10s) by Bach
   - [Canon in D](https://www.youtube.com/watch?v=jXC9tuumjiA&t=12s) by Pachelbel
-  - [Silent Night] (https://www.youtube.com/watch?v=MynWwEsBWo4&t=70s) by Gruber, arr. [Excier J. Rodriguez](https://www.stringsbymail.com/rodriguez-a-yuletide-christmas-ten-christmas-carols-for-two-guitars-20415.html)
+  - [Silent Night](https://www.youtube.com/watch?v=MynWwEsBWo4&t=70s) by Gruber, arr. [Excier J. Rodriguez](https://www.stringsbymail.com/rodriguez-a-yuletide-christmas-ten-christmas-carols-for-two-guitars-20415.html)
 * DanielP
   - [Toccata and Fugue in D minor](https://www.youtube.com/watch?v=6jtuTCy8RXg) by Bach
 * LudoM
