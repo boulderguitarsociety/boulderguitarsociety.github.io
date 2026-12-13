@@ -50,7 +50,7 @@ This program will feature several of Mark's favorite pieces and may very well in
   - [Sonata in G](https://www.youtube.com/watch?v=Fgbt1pde94Q) K.380 by Scarlatti, arr. David Russell
 * JeffO
   - Played and sang _Happy Days Are Here Again_ from the November sightreading handout:
-    * ![https://jjolson.net/BGS/Nov2026-1.png]
+    * ![Smiley Sightreads fretboard](https://jjolson.net/BGS/Nov2026-1.png)
     * see the [story](https://jjolson.net/BGS/Nov2026.html)
     * see the [music](https://jjolson.net/BGS/Nov2026.pdf)
 * KyleT
