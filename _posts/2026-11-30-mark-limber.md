@@ -49,8 +49,8 @@ This program will feature several of Mark's favorite pieces and may very well in
   - [Serenata Española](https://www.youtube.com/watch?v=PUBrme35Ge0) by Joaquim Malats, arr. Tárrega
   - [Sonata in G](https://www.youtube.com/watch?v=Fgbt1pde94Q) K.380 by Scarlatti, arr. David Russell
 * JeffO
-  - Played and sang _Happy Days Are Here Again_ from the November sightreading handout:
-    * ![Smiley Sightreads fretboard](https://jjolson.net/BGS/Nov2026-1.png)
+  - Played and sang _Happy Days Are Here Again_ <br>from the November sightreading handout:
+    * <img src="https://jjolson.net/BGS/Nov2026-1.png" alt="Smiley Sightreads fretboard" style="width: 300px;">
     * see the [story](https://jjolson.net/BGS/Nov2026.html)
     * see the [music](https://jjolson.net/BGS/Nov2026.pdf)
 * KyleT
