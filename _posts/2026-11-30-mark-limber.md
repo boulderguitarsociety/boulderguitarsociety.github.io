@@ -1,7 +1,7 @@
 ---
 layout: an-event
 title: "Mark Limber"
-brief: "Some of Mark's favorite pieces"
+brief: "Some of Mark's favorite pieces ..."
 tags:
 - Mark Limber
 - Sadie Zukowski
@@ -40,8 +40,20 @@ This program will feature several of Mark's favorite pieces and may very well in
 ![line](/pics/wgly-line.png)
 
 * MartinT
+  - [Jesu,Joy of Man's Desiring](https://www.youtube.com/watch?v=NBrCa6GXzrU&t=10s) by Bach
+  - [Canon in D](https://www.youtube.com/watch?v=jXC9tuumjiA&t=12s) by Pachelbel
+  - [Silent Night] (https://www.youtube.com/watch?v=MynWwEsBWo4&t=70s) by Gruber, arr. [Excier J. Rodriguez](https://www.stringsbymail.com/rodriguez-a-yuletide-christmas-ten-christmas-carols-for-two-guitars-20415.html)
 * DanielP
+  - [Toccata and Fugue in D minor](https://www.youtube.com/watch?v=6jtuTCy8RXg) by Bach
 * LudoM
+  - [Serenata Española](https://www.youtube.com/watch?v=PUBrme35Ge0) by Joaquim Malats, arr. Tárrega
+  - [Sonata in G](https://www.youtube.com/watch?v=Fgbt1pde94Q) K.380 by Scarlatti, arr. David Russell
 * JeffO
+  - Played and sang _Happy Days Are Here Again_ from the November sightreading handout:
+    * ![https://jjolson.net/BGS/Nov2026-1.png]
+    * see the [story](https://jjolson.net/BGS/Nov2026.html)
+    * see the [music](https://jjolson.net/BGS/Nov2026.pdf)
 * KyleT
+  - <ins>_The Legend of Zelda_</ins> which he composed
 * MarkC
+  - [_Prelude No.4_](https://www.youtube.com/watch?v=PJiZ-uUaOQ8&t=11s) by Villa-Lobos
