@@ -26,6 +26,7 @@ Dominick playing "The Only Road Home"
 * MartinT
    - Barrios: [Julia Florida](https://www.youtube.com/watch?v=el8INz2TKxg)
 * JeffO
+   - <img src="https://jjolson.net/BGS/Apr2026-1.png" alt="Sightread Some Sad Sighs" style="width: 300px;">
    - Used the piano to show how the chords in Chopin's Prelude No.4 in E minor could be expressed as the simple counter melody in [this month's sightreading handout](https://jjolson.net/BGS/Apr2026.pdf).
 * LudoM
    - Lucia: [Guajiras de Lucia](https://www.youtube.com/watch?v=9UYjc75ZV6E)
