@@ -48,6 +48,7 @@ After the quintet, Mark finished with a solo.  Following a break there was the u
 * DanielP
    - Ode to Joy, Beethoven, [arr. by Bridget Mermikides](https://www.amazon.com/Classical-Anthology-Masterpieces-Beethoven-Tchaikovsky/dp/1495046257/)
 * JeffO (on piano)
+   _ <img src="https://jjolson.net/BGS/Mar2025-1.png" alt="Synchronizing Syncopated Sightreads" style="width: 300px;">
    - Played Vivaldi's chord progression from the [Mar2025](https://jjolson.net/BGS/Mar2025.pdf) sightreading
    - Also demonstrated effect of a rhythm change in Scott Joplin's Bethena
 * MarkC

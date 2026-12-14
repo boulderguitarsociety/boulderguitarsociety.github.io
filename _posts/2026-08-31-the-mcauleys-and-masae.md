@@ -88,6 +88,7 @@ Bob played three sets: <br>(1) Sor's Opus 9 _Variations on a Theme by Mozart_, <
    - Barrios: [_Julia Florida_](https://www.youtube.com/watch?v=el8INz2TKxg)
    - Granados: [_La Maja de Goya_](https://youtu.be/4T7oag4HCTI?is=wluN_kTIFEdwUp6e)
 * JeffO and TobyG
+   - <img src="https://jjolson.net/BGS/Aug2026-1.png" alt="Back-to-Back Bach Bassi" style="width: 300px;">
    - Jeff on piano demoed this month's sightreading handout:<br>[Back-to-Back Bach Bassi](https://jjolson.net/BGS/Aug2026.html)
    - Toby on guitar played this month's [Exercise 1](https://jjolson.net/BGS/Aug2026.pdf) (from BWV 1041)
 * TobyG played and sang an old Hot Tuna song:

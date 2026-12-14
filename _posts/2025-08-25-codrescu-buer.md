@@ -37,6 +37,7 @@ Program:
 * DanielP
    - [The Black Cockatoo Flying Alone](https://www.youtube.com/watch?v=bPlc1sbQqXw), by Richard Charlton (2008)
 * JeffO
+   _ <img src="https://jjolson.net/BGS/Aug2025-1.png" alt="A Moonlight Sightread" style="width: 300px;">
    - his arrangement of Debussy's [Clair de Lune](https://www.youtube.com/watch?v=0_RnlOWmZD4) (1905)  
    from [this month's sightreading handout](https://jjolson.net/BGS/Aug2025.html)
 * LudoM

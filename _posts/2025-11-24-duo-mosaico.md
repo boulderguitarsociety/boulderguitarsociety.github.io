@@ -57,7 +57,9 @@ They played:
    - "[Watercolor](https://www.youtube.com/watch?v=SYEsl_0lC9c&t=5s)" and "[Sorrow's Wake](https://www.youtube.com/watch?v=6gFF0D0RsVc&t=5s)", both by Andrew York
 * JeffO
    - His melodic reduction of "[Capricho Árabe](https://www.youtube.com/watch?v=P7ZLcUYzvnc&t=12s)"
+   - <img src="https://jjolson.net/BGS/Oct2025-1.png" alt="Sceamingly Similar Sightreads" style="width: 300px;">
    - As featured in last month's [sightreading handout](https://jjolson.net/BGS/Oct2025.html).
+   - <img src="https://jjolson.net/BGS/CaprichoArabe-1.png" alt="in Arabic script" style="width: 300px;">
    - Recently published as [IMSLP1002597](https://imslp.org/wiki/Capricho_%C3%A1rabe_(T%C3%A1rrega,_Francisco)#IMSLP1002597)
 * LudoM
    - "[Chôros No. 1](https://www.youtube.com/watch?v=8SkxhoWBcCE)" by Villa-Lobos
