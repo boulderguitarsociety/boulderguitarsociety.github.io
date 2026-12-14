@@ -39,7 +39,7 @@ Pieces by Czech composer Milan Tesař:
 * MarkC
    - [Lute Prelude](https://www.youtube.com/watch?v=erd2mQs6KxM) by Bach, BWV 999
 * JeffO
-   _ <img src="https://jjolson.net/BGS/Sep2025-1.png" alt="Another Moonlight Sightread" style="width: 300px;">
+   - <img src="https://jjolson.net/BGS/Sep2025-1.png" alt="Another Moonlight Sightread" style="width: 300px;">
    - played simple chords from [this month's sightreading handout](https://jjolson.net/BGS/Sep2025.html) (Moonlight Sonata)
 * LudoM
    - [Serenata Española](https://www.youtube.com/watch?v=bI3K-Ir_MWU) by Joaquim Malats (2000), ed. by E. Thorlaksson
