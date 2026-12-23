@@ -7,8 +7,8 @@ description: >-
 last_modified_at: 2026-10-15
 ---
 
-* Nov 30 - Mark Limber
 * Jan 25 - Benny Goldberg
 * Feb 22 - Gabriel Santiago
 * Mar 29 - Melda Turunçoğlu
 * Apr 26 - Rob Chirico
+* Sep 27 - Kevin Garry
